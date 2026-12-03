@@ -4,15 +4,17 @@
   "topic": "service",
   "name": "web-archive",
   "address": "https://web-archive.service.cells.sovereignweb.site",
-  "description": "A web archive service: gentle, cached copies of Wayback Machine and Wikipedia pages, indexed and kept in vaults, so every account can cite them as evidence.",
+  "description": "A web archive service: a gentle, cached library of Wayback Machine, Wikipedia, Wikidata and official government pages, indexed and kept in vaults, refreshed on a schedule once Dinis approves, so every account can cite them as evidence. Grows from Explorer to Villager to Town Planner, from LLM work to plain code.",
   "lead": "archive.b@SovereignWebsite.dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
   "members": [],
-  "status": "forming",
-  "started": "",
+  "status": "planning",
+  "started": "2026-12-03",
   "ends": "",
   "outputs": {
-    "video": "GitHub Releases of this repository, one per approved version",
-    "working_media": "sgit vault (not git)"
-  }
+    "vaults": "sgit vaults sealed to b.maestro (never git)",
+    "index": "small JSON indexes in site/data, each file under 2 MB",
+    "plan": "site/ and docs: archive-plan-phase1.md, awaiting Dinis's approval"
+  },
+  "partner": "The browser bridge cell (built on Dinis's Fix the Page Chrome extension) captures pages through his browser; this cell stores, indexes and serves them."
 }

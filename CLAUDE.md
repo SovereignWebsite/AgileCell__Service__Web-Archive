@@ -11,3 +11,9 @@
 ## This repository is an agile cell
 - One cell, one repository, one website (AgileCell__<Topic>__<Name> at <name>.<topic>.cells.sovereignweb.site). Keep `cell.json`, `now.md`, `backlog.json`, `board.json` and `chronicle.md` current; the board page shows `board.json`.
 - No file over 2 MB in git (`.github/ci/size-check.mjs`): above that needs a decision record with Dinis's sign-off. Final videos are GitHub Releases of this repository (RELEASES.md); working media live in the cell's sgit vault.
+
+## This cell: the web archive service
+- Purpose: a library other accounts cite as evidence. We keep our own copy of Wayback Machine, Wikipedia, Wikidata and official government pages, so nobody hits those servers repeatedly. Be gentle: cache first, identify ourselves, respect robots.txt and rate limits.
+- No fetching at scale before Dinis approves the plan. Never evade a block or a challenge (a 429 or a reset is an answer, not an obstacle). Reads that the cloud cannot make come through the browser bridge cell, with Dinis's browser doing the reading.
+- Every stored page records its source URL, capture time, content hash and licence. Vaults are sgit, sealed to b.maestro, never git. Only small indexes live in git.
+- No scheduled wake, no spend and no account opened without Dinis's word.

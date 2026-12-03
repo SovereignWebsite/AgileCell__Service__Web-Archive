@@ -7,8 +7,28 @@
   "cards": [
     {
       "id": "B1",
+      "column": "doing",
+      "what": "Commit phase 1 plan and decisions"
+    },
+    {
+      "id": "B2",
       "column": "todo",
-      "what": "Write the brief"
+      "what": "Dinis approves the plan"
+    },
+    {
+      "id": "B3",
+      "column": "todo",
+      "what": "Capture handoff format with browser bridge cell"
+    },
+    {
+      "id": "B4",
+      "column": "todo",
+      "what": "Index and vault layout"
+    },
+    {
+      "id": "B5",
+      "column": "todo",
+      "what": "Pilot batch, once approved"
     }
   ]
 }

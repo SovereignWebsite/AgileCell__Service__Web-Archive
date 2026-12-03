@@ -2,7 +2,27 @@
   "backlog": [
     {
       "id": "B1",
-      "what": "Write the brief: what the video says, for whom, and how long",
+      "what": "Commit session 1's phase 1 plan with the decisions Dinis must make",
+      "status": "doing"
+    },
+    {
+      "id": "B2",
+      "what": "Dinis approves or amends the plan (no fetching at scale before this)",
+      "status": "todo"
+    },
+    {
+      "id": "B3",
+      "what": "Agree the capture handoff format with the browser bridge cell",
+      "status": "todo"
+    },
+    {
+      "id": "B4",
+      "what": "Design the index and vault layout (URL, capture time, hash, source, licence)",
+      "status": "todo"
+    },
+    {
+      "id": "B5",
+      "what": "Pilot: a small, polite batch of pages, once approved",
       "status": "todo"
     }
   ]
