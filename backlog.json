@@ -3,12 +3,12 @@
     {
       "id": "B1",
       "what": "Commit session 1's phase 1 plan with the decisions Dinis must make",
-      "status": "doing"
+      "status": "done"
     },
     {
       "id": "B2",
       "what": "Dinis approves or amends the plan (no fetching at scale before this)",
-      "status": "todo"
+      "status": "doing"
     },
     {
       "id": "B3",

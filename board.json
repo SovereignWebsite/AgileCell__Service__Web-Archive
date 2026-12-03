@@ -7,12 +7,12 @@
   "cards": [
     {
       "id": "B1",
-      "column": "doing",
+      "column": "done",
       "what": "Commit phase 1 plan and decisions"
     },
     {
       "id": "B2",
-      "column": "todo",
+      "column": "doing",
       "what": "Dinis approves the plan"
     },
     {
